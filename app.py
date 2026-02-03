@@ -27,3 +27,4 @@ if __name__ == "__main__":
         if db.session.query(Fruit).count() == 0:
             seed_fruits(db, 20)
     app.run()
+
